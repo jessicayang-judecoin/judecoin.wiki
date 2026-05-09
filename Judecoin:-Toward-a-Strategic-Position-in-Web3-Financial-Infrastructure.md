@@ -1,6 +1,3 @@
-下面是**完整保留版**，没有压缩结构，只是把太绝对、太像官方定调的地方改得更稳，力度还在。
-
-```markdown
 > This research note is based on publicly visible roadmap items, technical progress, and ecosystem observations.  
 > Corrections and feedback are welcome if any interpretation is inaccurate, incomplete, or inconsistent with Judecoin’s official direction.
 
@@ -593,4 +590,3 @@ It may be competing for a position in the digital financial operating layer of t
 This article reflects community research observations and ecosystem analysis for discussion purposes only.
 
 It should not be interpreted as an official statement, investment advice, financial guidance, or technical confirmation of future outcomes.
-```
